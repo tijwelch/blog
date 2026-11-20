@@ -150,9 +150,19 @@ threads:
         detail: "Three escalating description regressions injected into one skill — down to claiming it formats APA citations — none detected, plus a sentinel string used as a control to rule out the harness not reaching the session at all"
       - post: fixtures-that-build-impossible-states
         detail: "The fix was verified by removing it and confirming the new regression test goes red; two tests that went green when a workaround was dropped were reverted anyway, because passing was exactly what the bug produced"
+      - post: the-tests-werent-the-slow-part
+        detail: "The first count of 'test runs' in a month of agent transcripts matched any command that mentioned a runner (`cat vitest.config.ts`, a grep for 'rspec'); the classifier was checked and rebuilt to parse the program actually invoked before any number was reported"
     strength: emerging
 
 connections:
+  - id: the-visible-activity-is-not-the-cost
+    title: "The thing you can watch is rarely the thing you pay for"
+    from: the-tests-werent-the-slow-part
+    to: the-eval-froze-the-part-that-mattered
+    description: "Test runs felt like the expensive part of agent work because they are the most visible; transcripts showed them at 2.6% of spend while review agents were 23%, and the review agents were running half the tests. The sourcing eval had the same shape: attention went to the stage being exercised while the misses started upstream. Measure from the record, not from what scrolls past."
+    discovered: 2026-11-20
+    tags: [agents, measurement, cost]
+
   - id: label-what-the-number-measures
     title: "A score needs its recipe as much as its scale"
     from: the-answer-key-scored-100
