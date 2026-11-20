@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="720" height="300" fill="#ffffff"/>
+  <text x="24" y="36" font-size="18" font-weight="600" fill="#1a1a1a">Share of a month of Claude Code spend</text>
+  <text x="24" y="58" font-size="13" fill="#666">~940 sessions, measured from local transcripts</text>
+
+  <text x="24" y="104" font-size="14" fill="#1a1a1a">Running test suites</text>
+  <rect x="240" y="88" width="47" height="24" rx="3" fill="#9aa5b1"/>
+  <text x="296" y="105" font-size="14" font-weight="600" fill="#1a1a1a">2.6%</text>
+
+  <text x="24" y="154" font-size="14" fill="#1a1a1a">All test work</text>
+  <text x="24" y="171" font-size="11" fill="#777">(writing, reading, lint, DB setup)</text>
+  <rect x="240" y="142" width="126" height="24" rx="3" fill="#9aa5b1"/>
+  <text x="375" y="159" font-size="14" font-weight="600" fill="#1a1a1a">7%</text>
+
+  <text x="24" y="212" font-size="14" fill="#1a1a1a">Review &amp; verify agents</text>
+  <rect x="240" y="196" width="414" height="24" rx="3" fill="#2f3b48"/>
+  <text x="663" y="213" font-size="14" font-weight="600" fill="#1a1a1a">23%</text>
+
+  <line x1="240" y1="240" x2="654" y2="240" stroke="#ddd"/>
+  <text x="24" y="272" font-size="12" fill="#555">Half of all test runs came from review agents writing throwaway probe tests to check their own findings.</text>
+</svg>
