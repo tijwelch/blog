@@ -126,6 +126,8 @@ threads:
     evidence:
       - post: a-model-asked-to-diagnose-will-return-a-diagnosis
         detail: "Blocker diagnosis moved out of the prompt into a jq precedence chain, including a per-PR unsigned-commit count no GitHub summary field reports; the prompt's remaining job is to quote it verbatim"
+      - post: the-diff-is-the-teacher
+        detail: "An outreach draft turned a seniority field used to pick candidates into a sentence about the reader ('early in their sales career'). Fields for targeting and facts the draft may say turned out to be different sets"
     strength: emerging
 
   - id: authority-split
@@ -155,6 +157,13 @@ threads:
     strength: emerging
 
 connections:
+  - id: the-signal-that-teaches-also-retires
+    title: "Let the evidence that creates a lesson also be what removes it"
+    from: the-diff-is-the-teacher
+    to: change-what-it-knows-not-what-its-told
+    description: "The nightly dream relies on a person striking a bad lesson. The edit loop removes that person: each line a lesson shapes is tagged with it, and if recruiters edit those lines out more often than they keep them, the lesson retires itself. That only works if the diff reads intent correctly. Merges, splits and rewrites all looked like deletions at first, which would have retired good lessons and taught 'leave this out' when the recruiter meant 'say it differently'."
+    discovered: 2026-11-30
+    tags: [agents, feedback-loops, memory]
   - id: the-visible-activity-is-not-the-cost
     title: "The thing you can watch is rarely the thing you pay for"
     from: the-tests-werent-the-slow-part
@@ -420,3 +429,10 @@ open_questions:
     raised_on: 2026-11-06
     status: open
     related_posts: [change-what-it-knows-not-what-its-told, the-agent-proposes-the-code-disposes]
+
+  - id: retirement-needs-volume
+    title: "Can a self-retiring lesson retire if its lines are rarely edited?"
+    description: "Edit-learned lessons retire when recruiters cut the lines written for them on 2+ drafts, more often than they keep them. That needs enough reviewed drafts touching the lesson. A lesson that's wrong but rarely triggered may never collect the strikes to leave, and recruiters who stop bothering to fix a line look the same as recruiters who agree with it. Worth watching how many lessons ever retire on their own versus by an admin removing them."
+    raised_on: 2026-11-30
+    status: open
+    related_posts: [the-diff-is-the-teacher, change-what-it-knows-not-what-its-told]
