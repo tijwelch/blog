@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">
+  <rect width="760" height="380" fill="#ffffff"/>
+  <text x="24" y="30" font-size="15" font-weight="600" fill="#222222">Three edits a line-by-line diff gets wrong</text>
+
+  <!-- column headers -->
+  <text x="24" y="64" font-weight="600" fill="#444444">What the recruiter did</text>
+  <text x="290" y="64" font-weight="600" fill="#8a3329">What a line diff reports</text>
+  <text x="530" y="64" font-weight="600" fill="#8a3329">What the learner concludes</text>
+  <line x1="24" y1="74" x2="736" y2="74" stroke="#dddddd"/>
+
+  <!-- row 1: merge -->
+  <rect x="24" y="86" width="246" height="70" rx="6" fill="#e6f2ea" stroke="#5f9c72"/>
+  <text x="36" y="108" font-weight="600" fill="#2f5e3d">Joined two sentences</text>
+  <text x="36" y="128" fill="#2f5e3d">with a comma. Every word</text>
+  <text x="36" y="146" fill="#2f5e3d">of the lesson's line kept.</text>
+  <rect x="290" y="86" width="220" height="70" rx="6" fill="#f1f1f1" stroke="#999999" stroke-dasharray="6 4"/>
+  <text x="302" y="112" fill="#444444">2 lines removed,</text>
+  <text x="302" y="132" fill="#444444">1 line added</text>
+  <rect x="530" y="86" width="206" height="70" rx="6" fill="#fbecea" stroke="#c0675c"/>
+  <text x="542" y="112" fill="#8a3329">"Recruiters cut this</text>
+  <text x="542" y="132" fill="#8a3329">lesson." Two of these</text>
+  <text x="542" y="150" fill="#8a3329">and it retires.</text>
+
+  <!-- row 2: split -->
+  <rect x="24" y="168" width="246" height="70" rx="6" fill="#e6f2ea" stroke="#5f9c72"/>
+  <text x="36" y="190" font-weight="600" fill="#2f5e3d">Split one long line</text>
+  <text x="36" y="210" fill="#2f5e3d">into two. Same words,</text>
+  <text x="36" y="228" fill="#2f5e3d">shorter sentences.</text>
+  <rect x="290" y="168" width="220" height="70" rx="6" fill="#f1f1f1" stroke="#999999" stroke-dasharray="6 4"/>
+  <text x="302" y="194" fill="#444444">1 line removed,</text>
+  <text x="302" y="214" fill="#444444">2 lines added</text>
+  <rect x="530" y="168" width="206" height="70" rx="6" fill="#fbecea" stroke="#c0675c"/>
+  <text x="542" y="194" fill="#8a3329">Same false strike</text>
+  <text x="542" y="214" fill="#8a3329">against the lesson.</text>
+
+  <!-- row 3: rewrite -->
+  <rect x="24" y="250" width="246" height="70" rx="6" fill="#e6f2ea" stroke="#5f9c72"/>
+  <text x="36" y="272" font-weight="600" fill="#2f5e3d">Rewrote a paragraph</text>
+  <text x="36" y="292" fill="#2f5e3d">in their own words.</text>
+  <rect x="290" y="250" width="220" height="70" rx="6" fill="#f1f1f1" stroke="#999999" stroke-dasharray="6 4"/>
+  <text x="302" y="276" fill="#444444">All removals first, additions</text>
+  <text x="302" y="296" fill="#444444">last, then cut at a cap</text>
+  <rect x="530" y="250" width="206" height="70" rx="6" fill="#fbecea" stroke="#c0675c"/>
+  <text x="542" y="276" fill="#8a3329">"Leave this out," when</text>
+  <text x="542" y="296" fill="#8a3329">they meant "say it</text>
+  <text x="542" y="314" fill="#8a3329">differently."</text>
+
+  <text x="24" y="356" fill="#666666">Fix: a line counts as kept if most of its words survive anywhere in the new email, and removed and added lines stay paired in reading order.</text>
+</svg>
