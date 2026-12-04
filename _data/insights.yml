@@ -348,6 +348,14 @@ connections:
     discovered: 2026-11-13
     tags: [reliability, silent-failure, debugging, networking]
 
+  - id: winners-carry-their-circumstances
+    title: "Ranking by outcome learns the situation, not the choice"
+    from: your-best-emails-are-mostly-your-best-searches
+    to: the-answer-key-scored-100
+    description: "The answer-key post insisted a scoreboard grade itself first: what does 100 look like, what does noise look like. The email post is the same check pointed at historical data. Shuffling emails into random 'better' halves produced rules as convincing as the real split, which is a noise floor the pattern-miner never cleared. Replaying the picker showed unpicked follow-ups from the same searches carried most of the picked emails' edge, a built-in control that showed the score belonged to the search. Both times the fix was to build the comparison before trusting the number: a deliberately bad baseline there, a randomized split inside a search here."
+    discovered: 2026-12-04
+    tags: [experimentation, evals, confounding, statistics]
+
 predictions:
   - id: autonomous-content-pipeline
     title: "This becomes a full autonomous content pipeline"
