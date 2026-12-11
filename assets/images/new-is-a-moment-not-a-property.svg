@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">
+  <rect width="760" height="360" fill="#ffffff"/>
+  <text x="24" y="30" font-size="15" font-weight="600" fill="#222222">Three ways to say "only new jobs", and what each does at switch-on</text>
+
+  <!-- column headers -->
+  <text x="24" y="64" font-weight="600" fill="#444444">The job</text>
+  <text x="262" y="58" font-weight="600" fill="#444444">By state</text>
+  <text x="262" y="74" fill="#777777" font-size="12">"untouched and active"</text>
+  <text x="430" y="58" font-weight="600" fill="#444444">By date</text>
+  <text x="430" y="74" fill="#777777" font-size="12">"created after release"</text>
+  <text x="598" y="58" font-weight="600" fill="#444444">By snapshot</text>
+  <text x="598" y="74" fill="#777777" font-size="12">"not in the saved list"</text>
+  <line x1="24" y1="84" x2="736" y2="84" stroke="#dddddd"/>
+
+  <!-- row 1 -->
+  <rect x="24" y="96" width="218" height="70" rx="6" fill="#f1f1f1" stroke="#999999"/>
+  <text x="36" y="118" font-weight="600" fill="#444444">Old, but never touched</text>
+  <text x="36" y="138" fill="#444444">Active for months, still on</text>
+  <text x="36" y="156" fill="#444444">default templates. 3 of 94.</text>
+  <rect x="262" y="96" width="148" height="70" rx="6" fill="#fbecea" stroke="#c0675c"/>
+  <text x="274" y="124" font-weight="600" fill="#8a3329">Drafted</text>
+  <text x="274" y="144" fill="#8a3329">looks brand new</text>
+  <rect x="430" y="96" width="148" height="70" rx="6" fill="#e6f2ea" stroke="#5f9c72"/>
+  <text x="442" y="134" font-weight="600" fill="#2f5e3d">Left alone</text>
+  <rect x="598" y="96" width="138" height="70" rx="6" fill="#e6f2ea" stroke="#5f9c72"/>
+  <text x="610" y="134" font-weight="600" fill="#2f5e3d">Left alone</text>
+
+  <!-- row 2 -->
+  <rect x="24" y="178" width="218" height="70" rx="6" fill="#f1f1f1" stroke="#999999"/>
+  <text x="36" y="200" font-weight="600" fill="#444444">Created early, starts later</text>
+  <text x="36" y="220" fill="#444444">Pending while the deal is open.</text>
+  <text x="36" y="238" fill="#444444">22 waiting at release.</text>
+  <rect x="262" y="178" width="148" height="70" rx="6" fill="#e6f2ea" stroke="#5f9c72"/>
+  <text x="274" y="216" font-weight="600" fill="#2f5e3d">Drafted</text>
+  <rect x="430" y="178" width="148" height="70" rx="6" fill="#fbecea" stroke="#c0675c"/>
+  <text x="442" y="206" font-weight="600" fill="#8a3329">Skipped forever</text>
+  <text x="442" y="226" fill="#8a3329">born before the line</text>
+  <rect x="598" y="178" width="138" height="70" rx="6" fill="#e6f2ea" stroke="#5f9c72"/>
+  <text x="610" y="216" font-weight="600" fill="#2f5e3d">Drafted</text>
+
+  <!-- row 3 -->
+  <rect x="24" y="260" width="218" height="70" rx="6" fill="#f1f1f1" stroke="#999999"/>
+  <text x="36" y="282" font-weight="600" fill="#444444">Created after release</text>
+  <text x="36" y="302" fill="#444444">The case everyone</text>
+  <text x="36" y="320" fill="#444444">has in mind.</text>
+  <rect x="262" y="260" width="148" height="70" rx="6" fill="#e6f2ea" stroke="#5f9c72"/>
+  <text x="274" y="298" font-weight="600" fill="#2f5e3d">Drafted</text>
+  <rect x="430" y="260" width="148" height="70" rx="6" fill="#e6f2ea" stroke="#5f9c72"/>
+  <text x="442" y="298" font-weight="600" fill="#2f5e3d">Drafted</text>
+  <rect x="598" y="260" width="138" height="70" rx="6" fill="#e6f2ea" stroke="#5f9c72"/>
+  <text x="610" y="298" font-weight="600" fill="#2f5e3d">Drafted</text>
+</svg>
