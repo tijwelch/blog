@@ -444,3 +444,10 @@ open_questions:
     raised_on: 2026-11-30
     status: open
     related_posts: [the-diff-is-the-teacher, change-what-it-knows-not-what-its-told]
+
+  - id: stand-ins-for-new
+    title: "How many 'new records only' rollouts are really running on a stand-in?"
+    description: "Turning on real writes for 'new jobs' surfaced two proxies for new, each wrong on a different group: a state rule that matched three stale jobs out of 94, and a creation-date rule that would have locked out 22 jobs created early and started later. The fix was a saved list of what existed at switch-on. It is the edge-shaped counterpart to converging on state: a moment has to be recorded when it happens. Worth watching whether the next 'only for new X' rollout starts from a snapshot, or rediscovers the proxies first."
+    raised_on: 2026-12-11
+    status: open
+    related_posts: [new-is-a-moment-not-a-property, provision-from-state-not-from-the-event, a-dry-run-is-a-second-implementation]
