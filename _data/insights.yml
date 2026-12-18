@@ -356,6 +356,14 @@ connections:
     discovered: 2026-12-04
     tags: [experimentation, evals, confounding, statistics]
 
+  - id: accidental-defaults-doing-real-work
+    title: "The bug was also the retry policy"
+    from: a-timer-set-at-startup-runs-on-the-restart-clock
+    to: retry-policies-are-bets-about-time
+    description: "The July post argued every retry constant is a bet about how fast another system moves. The extension timer shows the case where nobody placed the bet: a schedule that reset on every worker restart was checking 12 times an hour, and that runaway loop was quietly covering sign-in pickup and offline recovery. Making the 6-hour period real removed those for free behaviors, so each had to be written down as a choice (15 minutes unanswered, about a day for a rejected login). Fixing a too-eager loop is partly an exercise in finding what depended on it."
+    discovered: 2026-12-18
+    tags: [reliability, scheduling, retries, defaults]
+
 predictions:
   - id: autonomous-content-pipeline
     title: "This becomes a full autonomous content pipeline"
@@ -451,3 +459,10 @@ open_questions:
     raised_on: 2026-12-11
     status: open
     related_posts: [new-is-a-moment-not-a-property, provision-from-state-not-from-the-event, a-dry-run-is-a-second-implementation]
+
+  - id: test-asserts-the-argument-not-the-rate
+    title: "How many schedule tests check the argument and not how often the call happens?"
+    description: "The extension had a passing test that the alarm was created with a 360-minute period. It was, on every worker restart, so the real rate was 12 checks an hour. The side-by-side run of old and new builds against fake servers caught what the unit test could not. The fix has merged but is waiting on store review, so the production effect is still a prediction: about 41,000 'nothing to do' checks a day should collapse while roughly 24 syncs a week hold steady. Worth checking once it ships."
+    raised_on: 2026-12-18
+    status: open
+    related_posts: [a-timer-set-at-startup-runs-on-the-restart-clock, retry-policies-are-bets-about-time, the-pipeline-that-never-ran]
