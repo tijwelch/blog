@@ -364,6 +364,14 @@ connections:
     discovered: 2026-12-18
     tags: [reliability, scheduling, retries, defaults]
 
+  - id: size-the-question-before-the-answer
+    title: "Careful work on an unsized question"
+    from: a-bulk-tool-needs-a-bulk-problem
+    to: the-tests-werent-the-slow-part
+    description: "The November post found that the visible activity (test runs) was not where the time went, and the only way to know was to add it up. The bulk-view post is the design version. Four options and eighteen real-app screens were judged with care, then one production count showed the screen had little to do: 254 of 605 flagged people were already handled by an automation whose flag was never cleared, and about 73 a month newly needed a fix across 90 searches. Both times the impression came from what was easy to see (a spinner, a seeded demo list of 21) and the correction came from counting the real thing."
+    discovered: 2026-12-28
+    tags: [measurement, design, product, simplicity]
+
 predictions:
   - id: autonomous-content-pipeline
     title: "This becomes a full autonomous content pipeline"
