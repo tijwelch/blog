@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">
+  <rect width="760" height="330" fill="#ffffff"/>
+  <text x="24" y="30" font-size="15" font-weight="600" fill="#222222">What the badge would count: 605 people "not sending"</text>
+  <text x="24" y="50" fill="#777777" font-size="12">By reason, and what a bulk screen could do for each group</text>
+
+  <!-- stacked bar -->
+  <rect x="24" y="70" width="299" height="54" fill="#f1f1f1" stroke="#999999"/>
+  <rect x="323" y="70" width="205" height="54" fill="#fdf3dc" stroke="#c9a24a"/>
+  <rect x="528" y="70" width="126" height="54" fill="#f1f1f1" stroke="#999999"/>
+  <rect x="654" y="70" width="76" height="54" fill="#fbecea" stroke="#c0675c"/>
+  <rect x="730" y="70" width="6" height="54" fill="#e6f2ea" stroke="#5f9c72"/>
+
+  <text x="36" y="102" font-size="18" font-weight="600" fill="#444444">254</text>
+  <text x="335" y="102" font-size="18" font-weight="600" fill="#7a5a12">174</text>
+  <text x="540" y="102" font-size="18" font-weight="600" fill="#444444">107</text>
+  <text x="666" y="102" font-size="18" font-weight="600" fill="#8a3329">65</text>
+
+  <!-- labels -->
+  <text x="24" y="150" font-weight="600" fill="#444444">Bounced, already moved</text>
+  <text x="24" y="168" fill="#444444">An automation handled these.</text>
+  <text x="24" y="186" fill="#444444">The flag was never cleared.</text>
+  <text x="24" y="210" font-weight="600" fill="#444444">Nothing to fix</text>
+
+  <text x="323" y="150" font-weight="600" fill="#7a5a12">No email address</text>
+  <text x="323" y="168" fill="#444444">58 new a month. A few big</text>
+  <text x="323" y="186" fill="#444444">batches, most 6 or fewer.</text>
+  <text x="323" y="210" font-weight="600" fill="#7a5a12">One bulk move helps</text>
+
+  <text x="528" y="150" font-weight="600" fill="#444444">Bounced, waiting</text>
+  <text x="528" y="168" fill="#444444">5 new a month.</text>
+  <text x="528" y="186" fill="#444444">Mostly old.</text>
+  <text x="528" y="210" font-weight="600" fill="#444444">Helps once</text>
+
+  <text x="654" y="150" font-weight="600" fill="#8a3329">No name</text>
+  <text x="654" y="168" fill="#444444">10 new</text>
+  <text x="654" y="186" fill="#444444">a month.</text>
+  <text x="654" y="210" font-weight="600" fill="#8a3329">Typed one</text>
+  <text x="654" y="228" font-weight="600" fill="#8a3329">at a time</text>
+
+  <!-- the sliver -->
+  <line x1="733" y1="64" x2="733" y2="52" stroke="#5f9c72"/>
+  <text x="736" y="46" text-anchor="end" font-weight="600" fill="#2f5e3d">5 for bulk "Send now"</text>
+
+  <line x1="24" y1="252" x2="736" y2="252" stroke="#dddddd"/>
+  <text x="24" y="278" font-weight="600" fill="#222222">About 73 people a month newly need a fix, across 90 live searches.</text>
+  <text x="24" y="300" fill="#444444">Under one per search. The backlog is big because it is old, not because it arrives in bulk.</text>
+</svg>
